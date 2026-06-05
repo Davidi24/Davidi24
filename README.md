@@ -86,7 +86,7 @@ I'm David â€” I make computers do impressive things, then pretend it was easy. ð
     <img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:YOUR_EMAIL" target="_blank">
-    <img alt="Email" src="https://img.shields.io/badge/Contact%20Me-D14836?&style=for-the-badge&logo=gmail&logoColor=white" />
+    <img alt="Email" src="https://img.shields.io/badge/Gmail-D14836?&style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
